@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meu Site</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="logo" href="/">Meu<span>Site</span></a><a href="/admin.html">Área do administrador</a></header>
+<main class="narrow">
+  <p class="eyebrow">BEM-VINDO</p><h1>Compartilhamento com transparência.</h1>
+  <p class="muted">Você controla o que deseja compartilhar. Nada é enviado antes da sua autorização.</p>
+  <section class="panel">
+    <h2>Compartilhar localização</h2>
+    <p>Se você permitir, sua localização aproximada por GPS será enviada ao painel do administrador enquanto esta página estiver aberta.</p>
+    <button id="location">Autorizar e compartilhar localização</button>
+    <p id="locationStatus" class="status" aria-live="polite">Não compartilhada.</p>
+  </section>
+  <section class="panel">
+    <h2>Compartilhar minha tela</h2>
+    <p>Ao clicar, o navegador abrirá uma janela para você escolher o que compartilhar. Você pode parar quando quiser.</p>
+    <button id="screen">Escolher tela e compartilhar ao vivo</button>
+    <button id="stop" class="secondary" hidden>Parar compartilhamento</button>
+    <p id="screenStatus" class="status" aria-live="polite">Não compartilhada.</p>
+  </section>
+  <p class="notice">Ao autorizar, você concorda que o administrador autenticado veja somente a localização ou a tela que você escolheu compartilhar. Não compartilhe informações privadas na tela.</p>
+</main>
+<script src="/socket.io/socket.io.js"></script><script src="/visitor.js"></script></body></html>

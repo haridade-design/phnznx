@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painel — Meu Site</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="logo" href="/">Meu<span>Site</span></a><span class="muted">Painel privado</span></header>
+<main>
+  <section id="loginBox" class="panel narrow">
+    <p class="eyebrow">ADMINISTRADOR</p><h1>Entrar no painel</h1>
+    <label for="password">Senha de administrador</label><input id="password" type="password" autocomplete="current-password">
+    <button id="login">Entrar</button><p id="loginStatus" class="status" aria-live="polite"></p>
+  </section>
+  <section id="dashboard" hidden>
+    <div class="heading"><div><p class="eyebrow">VISÃO GERAL</p><h1>Visitantes autorizados</h1></div><button id="logout" class="secondary">Sair</button></div>
+    <p class="muted">A lista mostra apenas pessoas com esta página aberta. Dados temporários; desaparecem quando desconectam ou o servidor reinicia.</p>
+    <div id="visitors" class="cards"><p class="muted">Conectando…</p></div>
+  </section>
+</main>
+<script src="/socket.io/socket.io.js"></script><script src="/admin.js"></script></body></html>
